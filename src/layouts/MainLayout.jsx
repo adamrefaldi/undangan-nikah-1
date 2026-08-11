@@ -3,6 +3,8 @@ import { HeroSection } from '../components/sections/HeroSection';
 import { QuoteSection } from '../components/quote/QuoteSection';
 import { ProfileSection } from '../components/profile/ProfileSection';
 import { EventSection } from '../components/event/EventSection';
+import { LoveStorySection } from '../components/story/LoveStorySection';
+import { GallerySection } from '../components/gallery/GallerySection';
 
 export function MainLayout() {
   return (
@@ -10,8 +12,11 @@ export function MainLayout() {
       <HeroSection />
       <QuoteSection />
       <ProfileSection />
+      <LoveStorySection />
       <EventSection />
+      <GallerySection />
     </main>
   );
 }
+
 

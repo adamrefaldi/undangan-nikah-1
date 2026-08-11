@@ -7,7 +7,7 @@ export function AudioPlayer({ shouldPlay = false }) {
   const [hasInteracted, setHasInteracted] = useState(false);
 
   // Source audio (Royalty-free wedding/romantic background audio fallback)
-  const audioSrc = "https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=wedding-romantic-background-112349.mp3";
+  const audioSrc = "audio/nantiKitaSepertiIni.mp3";
 
   // Trigger autoplay when parent notifies user opened cover
   useEffect(() => {

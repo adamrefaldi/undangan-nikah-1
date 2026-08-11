@@ -62,7 +62,7 @@ export function CoverModal({ isOpen, onOpen }) {
       {/* Center Couple Names & Guest Invitation Card */}
       <div className="my-auto py-8 max-w-lg w-full flex flex-col items-center gap-6 animate-fade-in">
         <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl text-white font-light tracking-wider drop-shadow-lg leading-tight">
-          Habib <span className="font-serif italic font-normal text-amber-200/90">&amp;</span> Adiba
+          Bella <span className="font-serif italic font-normal text-amber-200/90">&amp;</span> Bagus
         </h1>
 
         <div className="w-16 h-[1px] bg-gradient-to-r from-transparent via-amber-200/50 to-transparent my-2" />
@@ -93,7 +93,7 @@ export function CoverModal({ isOpen, onOpen }) {
 
       {/* Bottom Footer Subtitle */}
       <div className="pb-8 text-white/60 text-xs tracking-widest uppercase font-light">
-        #HabibAdibaWedding
+        #BagusBellaWedding
       </div>
     </div>
   );

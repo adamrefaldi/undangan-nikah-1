@@ -1,22 +1,19 @@
-# Issue #5: Interactive Photo Gallery, Lightbox & Love Story Timeline
+# Issue #9: Digital Gift (Amplop Digital) & RSVP / Guestbook Form
 
 ## 1. Ringkasan
-Fokus dari issue ini adalah menambahkan elemen visual interaktif pada halaman undangan, yaitu galeri foto pre-wedding/kebersamaan, fitur lightbox untuk melihat foto dalam ukuran besar, serta linimasa perjalanan cinta (love story timeline) yang dilengkapi dengan animasi halus saat di-scroll.
+Fokus dari issue ini adalah menyelesaikan bagian akhir dari halaman undangan digital, yang meliputi fitur Amplop Digital (Digital Gift) untuk memudahkan pemberian hadiah/dana, formulir RSVP beserta buku tamu (Guestbook) interaktif, dan bagian Footer penutup.
 
-## 2. Pustaka (Library) yang Perlu Diinstal
-- `framer-motion` (Berhasil diinstal & diintegrasikan).
+## 2. Struktur Komponen (Files Created & Updated)
+- **`src/components/gift/DigitalGift.jsx`**: Menampilkan nomor rekening BCA & Mandiri, alamat pengiriman kado fisik, dan fitur salin rekening/alamat ke clipboard dengan toast notification.
+- **`src/components/rsvp/GuestbookList.jsx`**: Menampilkan daftar ucapan dan doa dari tamu undangan dengan badge status kehadiran dan scrollable container.
+- **`src/components/rsvp/RSVPSection.jsx`**: Form konfirmasi kehadiran (Nama, Kehadiran, Jumlah Tamu, Pesan/Doa) dengan integrasi langsung ke `GuestbookList` secara real-time.
+- **`src/components/layout/Footer.jsx`**: Seksi penutup ucapan terima kasih dari kedua keluarga besar dan kredit "Made by Adam Refaldi".
+- **`src/layouts/MainLayout.jsx`**: Diupdate untuk mengintegrasikan `DigitalGift`, `RSVPSection`, dan `Footer`.
 
-## 3. Struktur Komponen (Files Created & Updated)
-- **`src/components/story/LoveStorySection.jsx`**: Linimasa vertikal perjalanan asmara dengan ikon node & animasi scroll `framer-motion`.
-- **`src/components/gallery/LightboxModal.jsx`**: Modal overlay layar penuh untuk pembesaran gambar dengan tombol nav & shortcut keyboard.
-- **`src/components/gallery/GallerySection.jsx`**: Grid galeri foto interaktif dengan efek hover & pemicu Lightbox.
-- **`src/layouts/MainLayout.jsx`**: Diupdate untuk mengintegrasikan `LoveStorySection` dan `GallerySection`.
-
-## 4. Status Checklist (Acceptance Criteria)
-- [x] Mengeksekusi instalasi library yang dibutuhkan (`framer-motion`).
-- [x] `LightboxModal.jsx` berhasil dibuat dengan fungsi membuka, menutup, dan me-render gambar secara proporsional.
-- [x] `GallerySection.jsx` berhasil dibuat dan menampilkan grid gambar dengan desain memukau serta memicu Lightbox ketika foto diklik.
-- [x] `LoveStorySection.jsx` berhasil dibuat dan menampilkan layout vertical timeline yang responsif.
-- [x] Implementasi animasi `framer-motion` (scroll reveal/fade-in) berfungsi dengan baik di `LoveStorySection` dan `GallerySection`.
-- [x] `GallerySection` dan `LoveStorySection` sudah disisipkan secara benar di `MainLayout.jsx`.
-- [x] Aplikasi dapat berjalan bebas dari error kompilasi dan interaksi Lightbox berjalan lancar.
+## 3. Status Checklist (Acceptance Criteria)
+- [x] `DigitalGift.jsx` berhasil dibuat dan tombol "Copy to Clipboard" berfungsi sempurna memicu visual toast sukses.
+- [x] `RSVPSection.jsx` menampilkan semua input lengkap dengan validasi sederhana.
+- [x] Saat form RSVP di-submit, datanya berhasil ditambahkan ke local state dan langsung muncul di `GuestbookList.jsx` secara real-time.
+- [x] `GuestbookList.jsx` dapat melakukan scrolling dengan mulus.
+- [x] `Footer.jsx` tampil rapi dan estetik di bagian paling bawah halaman undangan dengan kredit "Made by Adam Refaldi".
+- [x] Integrasi pada `MainLayout.jsx` berjalan baik tanpa merusak layout atau gaya responsif.
